@@ -1,0 +1,56 @@
+
+:root {
+    --primary-color: #ff69b4; /* Pink (Rosa fuerte) */
+    --secondary-color: #6a5acd; /* Lavender (Lavanda) */
+    --light-bg: #f8f9fa;
+    --dark-text: #212529;
+}
+
+body {
+    background-color: #fce4ec; /* Background muy claro y rosado */
+}
+
+
+.navbar-custom {
+    background-color: var(--primary-color);
+}
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-link {
+    color: #fff;
+}
+.navbar-custom .nav-link:hover {
+    color: #ffe0f0;
+}
+.navbar-custom .nav-link.active {
+    color: var(--secondary-color);
+    font-weight: bold;
+}
+
+
+h1, h2, h3 {
+    color: var(--secondary-color);
+}
+
+
+.card-header {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+
+.btn-custom {
+    background-color: var(--secondary-color);
+    color: white;
+    border: none;
+}
+.btn-custom:hover {
+    background-color: #483d8b;
+    color: white;
+}
+
+
+.logo-usac, .logo-efpem {
+    max-width: 150px;
+    height: auto;
+    margin: 10px;
+}
